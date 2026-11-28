@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <rect x="30" y="30" width="740" height="440" fill="#F7F7F7" stroke="#CED4DA" stroke-width="2"/>
+  <!-- Ballroom Ceiling & Stage -->
+  <rect x="80" y="65" width="640" height="255" fill="#FFFFFF" stroke="#CED4DA"/>
+  <rect x="260" y="90" width="280" height="80" fill="#0F2353"/>
+  <rect x="260" y="166" width="280" height="4" fill="#CC1F27"/>
+  <!-- Banquet Tables -->
+  <circle cx="190" cy="245" r="34" fill="#FFFFFF" stroke="#9C8155" stroke-width="3"/>
+  <circle cx="330" cy="245" r="34" fill="#FFFFFF" stroke="#9C8155" stroke-width="3"/>
+  <circle cx="470" cy="245" r="34" fill="#FFFFFF" stroke="#9C8155" stroke-width="3"/>
+  <circle cx="610" cy="245" r="34" fill="#FFFFFF" stroke="#9C8155" stroke-width="3"/>
+  <rect x="80" y="350" width="640" height="80" fill="#0F2353"/>
+  <rect x="80" y="350" width="8" height="80" fill="#9C8155"/>
+  <text x="400" y="386" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" letter-spacing="2">GRAND BALLROOM &amp; DIPLOMATIC CONFERENCES</text>
+  <text x="400" y="410" text-anchor="middle" font-family="Roboto, sans-serif" font-size="13" fill="#9C8155" letter-spacing="1">UP TO 2,000 GUESTS • 12 EXECUTIVE BOARDROOMS</text>
+</svg>

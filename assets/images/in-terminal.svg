@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#1A326E"/>
+  <rect x="35" y="35" width="730" height="430" fill="#0F2353" stroke="#9C8155" stroke-width="2"/>
+  <!-- Terminal Concourse & Airside Suite -->
+  <rect x="80" y="75" width="640" height="235" fill="#FFFFFF"/>
+  <rect x="110" y="105" width="320" height="175" fill="#F7F7F7" stroke="#CED4DA"/>
+  <!-- Crisp Transit Bed -->
+  <rect x="145" y="165" width="250" height="90" fill="#0F2353"/>
+  <rect x="155" y="145" width="230" height="26" fill="#9C8155"/>
+  <rect x="175" y="150" width="75" height="18" fill="#FFFFFF"/>
+  <rect x="290" y="150" width="75" height="18" fill="#FFFFFF"/>
+  <!-- Terminal Gate Info Panel -->
+  <rect x="460" y="105" width="230" height="175" fill="#0F2353"/>
+  <rect x="460" y="105" width="230" height="6" fill="#CC1F27"/>
+  <text x="575" y="155" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="14" font-weight="700" fill="#9C8155" letter-spacing="2">TERMINAL 2 AIRSIDE</text>
+  <text x="575" y="190" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">97 SUITES</text>
+  <text x="575" y="225" text-anchor="middle" font-family="Roboto, sans-serif" font-size="13" fill="#CED4DA">6H • 12H • OVERNIGHT</text>
+  <text x="400" y="375" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" letter-spacing="2">IN-TERMINAL AIRPORT HOTEL</text>
+  <text x="400" y="403" text-anchor="middle" font-family="Roboto, sans-serif" font-size="13" fill="#9C8155" letter-spacing="1">DIRECTLY INSIDE BOLE INTERNATIONAL AIRPORT • ZERO VISA TRANSIT</text>
+</svg>

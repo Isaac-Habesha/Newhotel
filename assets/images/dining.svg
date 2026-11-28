@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#0F2353"/>
+  <rect x="30" y="30" width="740" height="440" fill="#FFFFFF" stroke="#9C8155" stroke-width="2"/>
+  <!-- Warm Architectural Arch & Sconces -->
+  <rect x="70" y="65" width="660" height="250" fill="#F7F7F7" stroke="#CED4DA"/>
+  <circle cx="210" cy="135" r="24" fill="#9C8155" opacity="0.25"/>
+  <circle cx="210" cy="135" r="10" fill="#9C8155"/>
+  <circle cx="400" cy="135" r="24" fill="#9C8155" opacity="0.25"/>
+  <circle cx="400" cy="135" r="10" fill="#9C8155"/>
+  <circle cx="590" cy="135" r="24" fill="#9C8155" opacity="0.25"/>
+  <circle cx="590" cy="135" r="10" fill="#9C8155"/>
+  <!-- Fine Dining Tables -->
+  <rect x="140" y="275" width="140" height="14" fill="#0F2353"/>
+  <rect x="155" y="255" width="110" height="20" fill="#FFFFFF" stroke="#CED4DA"/>
+  <rect x="330" y="275" width="140" height="14" fill="#0F2353"/>
+  <rect x="345" y="255" width="110" height="20" fill="#FFFFFF" stroke="#CED4DA"/>
+  <rect x="520" y="275" width="140" height="14" fill="#0F2353"/>
+  <rect x="535" y="255" width="110" height="20" fill="#FFFFFF" stroke="#CED4DA"/>
+  <!-- Red & Gold Accent Banner -->
+  <rect x="70" y="345" width="660" height="80" fill="#0F2353"/>
+  <rect x="70" y="345" width="8" height="80" fill="#CC1F27"/>
+  <text x="400" y="382" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" letter-spacing="2">FINE DINING &amp; ETHIOPIAN COFFEE LOUNGE</text>
+  <text x="400" y="408" text-anchor="middle" font-family="Roboto, sans-serif" font-size="13" fill="#9C8155" letter-spacing="1">INTERNATIONAL CUISINE • SKY BAR • 24/7 ROOM SERVICE</text>
+</svg>
